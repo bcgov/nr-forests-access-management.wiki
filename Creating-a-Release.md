@@ -48,5 +48,3 @@ It's possible that the version created by the hotfix release will clash with the
 -   Verify Prod deployment is successful, check [our site](https://fam.nrs.gov.bc.ca) is reachable , [API](https://6mud7781pe.execute-api.ca-central-1.amazonaws.com/v1/docs#/) is working
 -   Go to AWS PROD Cognito Dev clients, and manually add dev urls (non-fixed urls we write down in step 3) back
 -   Remove the release tag from the Prod protection rules
--   For admin management api, currently after deploying frontend will see CORS issue described in the previously ticket [#449](https://github.com/bcgov/nr-forests-access-management/issues/449#issuecomment-1507614836), can be solved by manually redeploy the admin management Api Gateway. See example:
-![image](https://github.com/user-attachments/assets/aa4067f9-e71d-4188-b2e6-81d143aac5dd)
